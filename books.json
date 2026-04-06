@@ -1,0 +1,259 @@
+{
+    "books": [
+        {
+            "title": "Zero to One",
+            "author": "Peter Thiel",
+            "fields": [
+                "entrepreneurship",
+                "startups",
+                "business"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Elon Musk",
+                    "field": "Entrepreneur, CEO of Tesla & SpaceX",
+                    "quote": "Worth reading as a corrective to the prevailing wisdom",
+                    "source": "Twitter/X"
+                }
+            ]
+        },
+        {
+            "title": "The Lean Startup",
+            "author": "Eric Ries",
+            "fields": [
+                "startups",
+                "entrepreneurship",
+                "business"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Naval Ravikant",
+                    "field": "Entrepreneur, Angel Investor",
+                    "quote": "Must read for anyone building a startup",
+                    "source": "Twitter/X"
+                }
+            ]
+        },
+        {
+            "title": "Thinking, Fast and Slow",
+            "author": "Daniel Kahneman",
+            "fields": [
+                "psychology",
+                "decision making",
+                "thinking"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Bill Gates",
+                    "field": "Co-founder of Microsoft",
+                    "quote": "One of the best books I've ever read",
+                    "source": "Gates Notes Blog"
+                }
+            ]
+        },
+        {
+            "title": "Poor Charlie's Almanack",
+            "author": "Charlie Munger",
+            "fields": [
+                "investing",
+                "mental models",
+                "decision making"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Naval Ravikant",
+                    "field": "Entrepreneur, Angel Investor",
+                    "quote": "The blueprint for thinking clearly",
+                    "source": "Twitter/X"
+                }
+            ]
+        },
+        {
+            "title": "The Intelligent Investor",
+            "author": "Benjamin Graham",
+            "fields": [
+                "investing",
+                "finance",
+                "wealth"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Warren Buffett",
+                    "field": "CEO of Berkshire Hathaway",
+                    "quote": "The best book on investing ever written",
+                    "source": "Annual shareholder letter"
+                }
+            ]
+        },
+        {
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "fields": [
+                "productivity",
+                "habits",
+                "self improvement"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Naval Ravikant",
+                    "field": "Entrepreneur, Angel Investor",
+                    "quote": "Small habits compound into massive results",
+                    "source": "Twitter/X"
+                }
+            ]
+        },
+        {
+            "title": "Deep Work",
+            "author": "Cal Newport",
+            "fields": [
+                "productivity",
+                "focus",
+                "self improvement"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Bill Gates",
+                    "field": "Co-founder of Microsoft",
+                    "quote": "A must read for knowledge workers",
+                    "source": "Gates Notes Blog"
+                }
+            ]
+        },
+        {
+            "title": "The Almanack of Naval Ravikant",
+            "author": "Eric Jorgenson",
+            "fields": [
+                "wealth",
+                "entrepreneurship",
+                "philosophy"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Tim Ferriss",
+                    "field": "Entrepreneur, Author, Podcaster",
+                    "quote": "This book is a cheat code for life",
+                    "source": "Tim Ferriss Show Podcast"
+                }
+            ]
+        },
+        {
+            "title": "Sapiens",
+            "author": "Yuval Noah Harari",
+            "fields": [
+                "history",
+                "science",
+                "philosophy"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Barack Obama",
+                    "field": "44th President of the United States",
+                    "quote": "Fascinating look at human history",
+                    "source": "Twitter/X"
+                }
+            ]
+        },
+        {
+            "title": "The 4-Hour Workweek",
+            "author": "Tim Ferriss",
+            "fields": [
+                "entrepreneurship",
+                "lifestyle",
+                "productivity"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Mark Zuckerberg",
+                    "field": "CEO of Meta",
+                    "quote": "Changed how I think about work and life",
+                    "source": "Facebook post"
+                }
+            ]
+        },
+        {
+            "title": "Principles",
+            "author": "Ray Dalio",
+            "fields": [
+                "leadership",
+                "investing",
+                "decision making"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Bill Gates",
+                    "field": "Co-founder of Microsoft",
+                    "quote": "One of the most important books you can read",
+                    "source": "Gates Notes Blog"
+                }
+            ]
+        },
+        {
+            "title": "The Hard Thing About Hard Things",
+            "author": "Ben Horowitz",
+            "fields": [
+                "startups",
+                "leadership",
+                "entrepreneurship"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Sam Altman",
+                    "field": "CEO of OpenAI",
+                    "quote": "The most honest book about startups ever written",
+                    "source": "Twitter/X"
+                }
+            ]
+        },
+        {
+            "title": "Man's Search for Meaning",
+            "author": "Viktor Frankl",
+            "fields": [
+                "psychology",
+                "philosophy",
+                "mindset"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Naval Ravikant",
+                    "field": "Entrepreneur, Angel Investor",
+                    "quote": "Read this to understand what truly matters",
+                    "source": "Twitter/X"
+                }
+            ]
+        },
+        {
+            "title": "Good to Great",
+            "author": "Jim Collins",
+            "fields": [
+                "business",
+                "leadership",
+                "management"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Jeff Bezos",
+                    "field": "Founder of Amazon",
+                    "quote": "Every leader should read this",
+                    "source": "Annual shareholder letter"
+                }
+            ]
+        },
+        {
+            "title": "The Psychology of Money",
+            "author": "Morgan Housel",
+            "fields": [
+                "finance",
+                "wealth",
+                "investing"
+            ],
+            "recommended_by": [
+                {
+                    "name": "Naval Ravikant",
+                    "field": "Entrepreneur, Angel Investor",
+                    "quote": "Best modern book on money and behavior",
+                    "source": "Twitter/X"
+                }
+            ]
+        }
+    ]
+}
